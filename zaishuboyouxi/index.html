@@ -1,0 +1,793 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>束博游戏动漫_束博游戏动漫周边与角色推荐_束博游戏动漫社区资讯</title>
+<meta name="description" content="束博游戏动漫专注游戏动漫内容与周边推荐，提供束博游戏动漫角色解析、新番资讯、收藏指南与社区交流，带你读懂二次元乐趣。">
+<meta name="keywords" content="束博游戏动漫,游戏动漫周边,游戏动漫角色,动漫资讯,二次元社区">
+<meta name="author" content="束博游戏动漫">
+<meta property="og:title" content="束博游戏动漫_束博游戏动漫周边与角色推荐_束博游戏动漫社区资讯">
+<meta property="og:description" content="束博游戏动漫专注游戏动漫内容与周边推荐，提供角色解析、新番资讯、收藏指南与社区交流。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b4cca;
+  --brand-deep:#252f8f;
+  --brand-soft:#e8ebff;
+  --accent:#ff7a59;
+  --accent-deep:#e35f3d;
+  --ink:#1b1d2b;
+  --ink-2:#4a4f66;
+  --ink-3:#7b8098;
+  --line:#e2e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(37,47,143,.08);
+  --shadow-lg:0 18px 50px rgba(37,47,143,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+::selection{background:var(--brand);color:#fff;}
+
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-deep);}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand) 0%,#6a7bff 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(59,76,202,.35);
+}
+.nav{display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:0;border-radius:10px;
+  width:44px;height:44px;color:var(--brand-deep);font-size:1.2rem;line-height:1;
+}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 12% -10%,#dfe4ff 0%,transparent 60%),
+             radial-gradient(900px 460px at 95% 8%,#ffe6dd 0%,transparent 58%),
+             linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:3.6rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.22;margin:.9rem 0 .8rem;
+  letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(59,76,202,.3);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);box-shadow:var(--shadow);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);}
+.hero-stats div span{font-size:.85rem;color:var(--ink-3);}
+.hero-art{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;transform:rotate(1.2deg);
+  transition:transform .5s;
+}
+.hero-art:hover{transform:rotate(0) translateY(-6px);}
+
+/* ===== Section base ===== */
+section{padding:3.4rem 0;}
+.sec-head{max-width:44em;margin-bottom:2rem;}
+.sec-head .tag{
+  font-size:.8rem;font-weight:800;color:var(--accent-deep);letter-spacing:.14em;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:.4rem 0 .6rem;line-height:1.3;}
+.sec-head p{color:var(--ink-2);margin:0;}
+
+/* ===== About / feature ===== */
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c9d0ff;}
+.card .icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.25rem;font-weight:800;
+  margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin:0 0 .5rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* ===== Filter / characters ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(59,76,202,.28);}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.char-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s;
+}
+.char-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-lg);}
+.char-card .thumb{aspect-ratio:16/10;overflow:hidden;background:#eef1ff;}
+.char-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.char-card:hover .thumb img{transform:scale(1.06);}
+.char-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.char-body h3{font-size:1.05rem;margin:0;}
+.char-body p{margin:0;font-size:.9rem;color:var(--ink-2);}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.badge{font-size:.76rem;font-weight:700;background:var(--brand-soft);color:var(--brand-deep);padding:.2rem .6rem;border-radius:8px;}
+.rate{font-size:.78rem;color:var(--ink-3);}
+.card-actions{display:flex;gap:.5rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);transition:all .2s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:#fff1ec;border-color:var(--accent);color:var(--accent-deep);}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2rem;}
+
+/* ===== News / list ===== */
+.news-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;}
+.news-list{display:flex;flex-direction:column;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.4rem;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.news-item time{font-size:.8rem;color:var(--ink-3);}
+.news-item h3{margin:.25rem 0 .45rem;font-size:1.06rem;}
+.news-item p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.side-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.side-box h3{margin:0 0 .9rem;font-size:1.05rem;}
+.side-box li{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2);}
+.side-box li:last-child{border-bottom:0;}
+.side-box li b{color:var(--brand-deep);}
+
+/* ===== FAQ ===== */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:var(--shadow);}
+.faq-item + .faq-item{border-top:1px solid var(--line);}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;padding:1.05rem 1.3rem;
+  font-size:.99rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .sign{flex:none;width:24px;height:24px;border-radius:8px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;transition:transform .25s,background .25s;}
+.faq-item.open .faq-q .sign{background:var(--brand);color:#fff;transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{margin:0;padding:0 1.3rem 1.1rem;color:var(--ink-2);font-size:.93rem;}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,#6a7bff 100%);
+  border-radius:24px;padding:2.6rem 2rem;color:#fff;text-align:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;inset:auto -60px -90px auto;width:260px;height:260px;
+  background:radial-gradient(circle,rgba(255,122,89,.55),transparent 65%);border-radius:50%;
+}
+.cta h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.4vw,1.9rem);position:relative;}
+.cta p{margin:0 auto 1.6rem;max-width:40em;color:rgba(255,255,255,.9);position:relative;}
+.cta .btn{position:relative;background:#fff;color:var(--brand-deep);}
+.cta .btn:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.22);}
+
+/* ===== Footer ===== */
+.site-footer{background:#191c33;color:#c9cde4;padding:2.8rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.88rem;color:#9aa0c0;margin:0;}
+.site-footer li{font-size:.88rem;padding:.28rem 0;color:#9aa0c0;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#7e84a6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* ===== Floating ===== */
+.to-top{
+  position:fixed;right:18px;bottom:22px;z-index:70;
+  width:48px;height:48px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 26px rgba(59,76,202,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#191c33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:90;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-art{transform:none;order:-1;}
+  .about-grid{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .news-layout{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;gap:.2rem;
+    box-shadow:0 14px 30px rgba(37,47,143,.12);
+    display:none;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.7rem .8rem;border-radius:10px;}
+  .header-inner{position:relative;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.2rem 0 2.4rem;}
+  .about-grid,.grid-3{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .cta{padding:2rem 1.2rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .logo span.name{font-size:1rem;}
+  .hero-stats div strong{font-size:1.25rem;}
+  .card-actions{flex-wrap:wrap;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="束博游戏动漫首页">
+      <span class="mark">束</span>
+      <span class="name">束博游戏动漫</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#about">品牌理念</a>
+      <a href="#characters">角色图鉴</a>
+      <a href="#news">资讯速递</a>
+      <a href="#guide">入坑指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 束博游戏动漫 · 二次元内容与周边</span>
+        <h1>在<em>束博游戏动漫</em>，找到属于你的角色与故事</h1>
+        <p class="lead">束博游戏动漫围绕游戏动漫作品展开深度内容创作与周边甄选，从角色图鉴、剧情解析到新番资讯与收藏指南，为喜欢二次元的你提供清晰、可信、有温度的阅读体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#characters">浏览角色图鉴</a>
+          <a class="btn btn-ghost" href="#guide">查看入坑指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>收录角色档案</span></div>
+          <div><strong>36 期</strong><span>季度新番盘点</span></div>
+          <div><strong>4200+</strong><span>社区收藏记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1531259683007-016a7b628fc3?auto=format&fit=crop&w=1000&q=70" alt="束博游戏动漫主题插画，二次元角色与收藏周边陈列场景" loading="eager" width="1000" height="667">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">About 束博</span>
+        <h2>束博游戏动漫在做什么</h2>
+        <p>我们把束博游戏动漫定位为一个偏内容型的二次元站点：不追热点噱头，而是用可读的档案、可核实的资讯与可参考的收藏建议，帮助玩家和观众更快理解作品内核。</p>
+      </div>
+      <div class="about-grid">
+        <article class="card">
+          <div class="icon">鉴</div>
+          <h3>角色图鉴与人物解析</h3>
+          <p>束博游戏动漫为每部重点作品建立角色档案，标注阵营、性格倾向、剧情关键节点与推荐观看顺序，让新老观众都能迅速理清人物关系网。</p>
+        </article>
+        <article class="card">
+          <div class="icon">讯</div>
+          <h3>新番与版本资讯速递</h3>
+          <p>按季度整理新番排期、游戏版本更新与联动活动，束博游戏动漫以时间线方式呈现，减少信息噪音，方便你安排追番与游玩节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon">藏</div>
+          <h3>周边精选与收藏建议</h3>
+          <p>从手办、徽章到画集与联名服饰，束博游戏动漫提供材质、比例、成色与保值维度的参考维度，帮助收藏者把预算花在真正喜欢的东西上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Characters -->
+  <section id="characters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Character Archive</span>
+        <h2>束博游戏动漫角色图鉴</h2>
+        <p>点击下方标签即可按题材筛选角色档案。每一份档案都包含角色定位、出场作品与推荐理由，欢迎点赞与收藏你喜欢的条目。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="角色题材筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="rpg" role="tab" aria-selected="false">奇幻角色扮演</button>
+        <button class="chip" data-cat="school" role="tab" aria-selected="false">校园青春</button>
+        <button class="chip" data-cat="mecha" role="tab" aria-selected="false">机甲科幻</button>
+        <button class="chip" data-cat="heal" role="tab" aria-selected="false">治愈日常</button>
+      </div>
+
+      <div class="grid-3" id="charGrid">
+        <article class="char-card" data-cat="rpg">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=70" alt="奇幻角色扮演类人物手办，束博游戏动漫角色图鉴收录条目" loading="lazy" width="700" height="438"></div>
+          <div class="char-body">
+            <h3>星轨剑士 · 远征阵营</h3>
+            <p>束博游戏动漫重点解析角色：以长线成长见长，战斗节奏由守转攻，适合喜欢剧情推进感的玩家。</p>
+            <div class="meta-row">
+              <span class="badge">奇幻史诗</span>
+              <span class="rate">推荐度 9.2</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-n="326">♥ 点赞 <b>326</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-cat="school">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1567103472667-6898f3a79cf2?auto=format&fit=crop&w=700&q=70" alt="校园青春题材动漫插画，束博游戏动漫角色档案配图" loading="lazy" width="700" height="438"></div>
+          <div class="char-body">
+            <h3>天台回声 · 美术部成员</h3>
+            <p>温柔而倔强的校园角色，束博游戏动漫以场景与台词的对照方式呈现其成长弧线，适合喜欢细腻情绪的观众。</p>
+            <div class="meta-row">
+              <span class="badge">校园青春</span>
+              <span class="rate">推荐度 8.8</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-n="214">♥ 点赞 <b>214</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-cat="mecha">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=700&q=70" alt="机甲科幻题材机体模型照片，束博游戏动漫科幻角色条目" loading="lazy" width="700" height="438"></div>
+          <div class="char-body">
+            <h3>钢翼编号七 · 驾驶员</h3>
+            <p>束博游戏动漫机甲单元主角：在高压任务中保持冷静判断，机体设定与人物台词高度统一，战斗戏份完成度高。</p>
+            <div class="meta-row">
+              <span class="badge">机甲科幻</span>
+              <span class="rate">推荐度 9.0</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-n="178">♥ 点赞 <b>178</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-cat="heal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=700&q=70" alt="治愈日常题材场景插画，束博游戏动漫角色推荐配图" loading="lazy" width="700" height="438"></div>
+          <div class="char-body">
+            <h3>街角咖啡店长 · 慢生活</h3>
+            <p>治愈系日常角色，束博游戏动漫推荐在周末午后观看，节奏舒缓，适合缓解疲劳与整理心情。</p>
+            <div class="meta-row">
+              <span class="badge">治愈日常</span>
+              <span class="rate">推荐度 8.6</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-n="132">♥ 点赞 <b>132</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-cat="rpg">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1601918774946-25832a4be0d6?auto=format&fit=crop&w=700&q=70" alt="奇幻题材法师角色装扮，束博游戏动漫角色图鉴补充条目" loading="lazy" width="700" height="438"></div>
+          <div class="char-body">
+            <h3>霜语法师 · 元素研究者</h3>
+            <p>以研究热情驱动的法师角色，束博游戏动漫在解析中强调其团队定位：控场为主、爆发为辅。</p>
+            <div class="meta-row">
+              <span class="badge">奇幻史诗</span>
+              <span class="rate">推荐度 8.9</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-n="96">♥ 点赞 <b>96</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="char-card" data-cat="school">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=70" alt="校园社团活动场景照片，束博游戏动漫校园题材角色配图" loading="lazy" width="700" height="438"></div>
+          <div class="char-body">
+            <h3>跑步社部长 · 接力赛篇</h3>
+            <p>束博游戏动漫校园角色推荐：以团队协作与自我突破为主题，几场关键比赛的分镜处理值得反复观看。</p>
+            <div class="meta-row">
+              <span class="badge">校园青春</span>
+              <span class="rate">推荐度 8.7</span>
+            </div>
+            <div class="card-actions">
+              <button class="mini-btn like" data-n="141">♥ 点赞 <b>141</b></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>暂时没有符合该题材的束博游戏动漫角色档案，试试其他标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">News Feed</span>
+        <h2>束博游戏动漫资讯速递</h2>
+        <p>束博游戏动漫以季度为周期整理行业动态，以下内容聚焦作品排期、周边发售与社区活动，帮助你在信息洪流里稳住节奏。</p>
+      </div>
+      <div class="news-layout">
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+            <h3>冬季新番排期公布：奇幻与日常题材各占半壁</h3>
+            <p>束博游戏动漫梳理本季新番列表后注意到，奇幻冒险与治愈日常的数量基本持平，机甲与科幻题材集中在后半段开播。对追番者来说，这意味着一月到三月的中段更容易出现排期密集的时段，建议提前规划观看顺序。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+            <h3>联名周边发售节奏加快，收藏者需关注三件事</h3>
+            <p>束博游戏动漫在整理周边发售信息时发现，近期联名款更倾向于限量与分批发售。收藏者可重点留意三件事：首批数量、材质说明与售后补件政策。提前确认这三点，能显著降低冲动消费带来的遗憾。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+            <h3>版本更新带来玩法调整，束博游戏动漫整理入门重点</h3>
+            <p>多个游戏动漫合作项目进入内容更新期，玩法调整幅度不小。束博游戏动漫建议新玩家先看更新说明中的核心机制变化，再决定培养方向，避免按旧攻略投入资源后需要重来。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+            <h3>社区线下活动回归，主题聚焦角色扮演与手办交流</h3>
+            <p>束博游戏动漫在今年秋季参与了多场社区交流活动，现场以角色扮演、手办展示与绘画共创为主。参与者普遍反馈，面对面交流更能发现细节与灵感，也有助于判断自己真正喜爱的方向。</p>
+          </article>
+        </div>
+        <aside class="side-box">
+          <h3>本周束博精选</h3>
+          <ul>
+            <li><b>角色档案</b> 星轨剑士 · 远征阵营解析</li>
+            <li><b>追番提示</b> 冬季新番三段式排期表</li>
+            <li><b>收藏建议</b> 手办材质与保存环境清单</li>
+            <li><b>社区活动</b> 绘画共创与角色扮演交流</li>
+            <li><b>阅读顺序</b> 新手友好的三部入门作品</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Getting Started</span>
+        <h2>束博游戏动漫入坑指南</h2>
+        <p>如果你刚接触游戏动漫，不妨按下面的顺序建立自己的观看与游玩节奏。束博游戏动漫建议先把兴趣点写下来，再按题材逐步扩展，会比一开始就追求「全部看完」轻松得多。</p>
+      </div>
+      <div class="about-grid">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>先确定偏好题材</h3>
+          <p>奇幻、校园、机甲、治愈这些大类之间差异很大。束博游戏动漫建议先各看一到两部代表作，确认自己更享受哪一种情绪体验，再深入追看同类作品。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>建立自己的档案表</h3>
+          <p>把喜欢的角色、作品与关键台词记下来，久而久之会形成个人档案。束博游戏动漫角色图鉴的结构可以直接参考，便于后续整理与回顾。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>理性对待周边消费</h3>
+          <p>周边是兴趣的延伸，不必追求数量。束博游戏动漫更推荐「少而精」的收藏方式，优先选择与角色设定契合、做工清晰的单品。</p>
+        </article>
+        <article class="card">
+          <div class="icon">04</div>
+          <h3>融入社区交换观点</h3>
+          <p>作品理解往往在交流中被拓宽。束博游戏动漫鼓励在不剧透的前提下分享观感，也欢迎把有争议的解析写清楚依据，让讨论更有价值。</p>
+        </article>
+        <article class="card">
+          <div class="icon">05</div>
+          <h3>保持观看节奏</h3>
+          <p>追番不是任务。束博游戏动漫建议每周固定一到两个放松时段，把新番资讯与实际观看分开安排，避免被更新节奏牵着走。</p>
+        </article>
+        <article class="card">
+          <div class="icon">06</div>
+          <h3>把灵感带到生活里</h3>
+          <p>角色扮演、绘画、手工模型都是很好的延伸方式。束博游戏动漫认为，把二次元的审美与创作欲融入日常，才是兴趣能长期保持的原因。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于束博游戏动漫的常见问题</h2>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q">束博游戏动漫的内容适合哪些人阅读？<span class="sign">+</span></button>
+          <div class="faq-a"><p>束博游戏动漫的内容同时面向刚入坑的新朋友和有一定积累的老玩家。新手可以从入坑指南与角色图鉴开始建立认知，老玩家则更关注剧情解析、版本动态与收藏维度的细节讨论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">角色图鉴里的信息如何更新？<span class="sign">+</span></button>
+          <div class="faq-a"><p>束博游戏动漫会在每部作品推出重要章节或版本更新后复核角色档案，补充新出场设定与定位变化。如果发现内容与作品实际不符，也欢迎通过反馈入口告诉我们，我们会尽快校对。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">周边推荐会不会偏向某个品类？<span class="sign">+</span></button>
+          <div class="faq-a"><p>不会。束博游戏动漫覆盖手办、徽章、画集、服饰等多个品类，评价维度统一为材质、还原度、定价与保值参考，不给单一品类额外权重，也不以销量替代判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何参与束博游戏动漫的社区交流？<span class="sign">+</span></button>
+          <div class="faq-a"><p>你可以通过页面底部的联系入口告诉我们你的兴趣方向，我们会按题材组织线上讨论与线下体验活动，包括角色扮演、手办展示与绘画共创等形式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>加入束博游戏动漫，一起记录喜欢的角色</h2>
+        <p>无论你是刚入坑的新朋友，还是已经积累了不少收藏的资深玩家，束博游戏动漫都欢迎你分享观点、推荐作品、补充角色档案。让好内容被更多人看见。</p>
+        <button class="btn" id="copyLink" type="button">复制本页链接并分享</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>束博游戏动漫</h4>
+        <p>束博游戏动漫是一个以内容为核心的二次元站点，专注角色图鉴、新番资讯、周边甄选与社区交流，希望让每一次喜欢都有据可循。</p>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#characters">角色图鉴</a></li>
+          <li><a href="#news">资讯速递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>新手参考</h4>
+        <ul>
+          <li><a href="#guide">入坑指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#characters">题材筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合作</h4>
+        <ul>
+          <li>内容投稿与选题建议</li>
+          <li>周边收藏交流</li>
+          <li>社区活动报名咨询</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 束博游戏动漫 · 游戏动漫内容与周边信息服务</span>
+      <span>面向游戏动漫爱好者的中文内容站点</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"束博游戏动漫",
+  "alternateName":"束博游戏动漫社区",
+  "url":"https://www.shubogameanime.example/",
+  "description":"束博游戏动漫专注游戏动漫内容与周边推荐，提供束博游戏动漫角色解析、新番资讯、收藏指南与社区交流。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.shubogameanime.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"束博游戏动漫",
+  "url":"https://www.shubogameanime.example/",
+  "logo":"https://www.shubogameanime.example/logo.png",
+  "description":"束博游戏动漫以角色图鉴、新番资讯与周边甄选为核心内容，服务游戏动漫爱好者。",
+  "sameAs":[]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('nav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='☰';
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var bar=document.getElementById('filterBar');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#charGrid .char-card'));
+  var emptyTip=document.getElementById('emptyTip');
+  bar.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    bar.querySelectorAll('.chip').forEach(function(c){
+      c.classList.remove('active');
+      c.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    var cat=btn.dataset.cat,shown=0;
+    cards.forEach(function(card){
+      var match=(cat==='all'||card.dataset.cat===cat);
+      card.style.display=match?'':'none';
+      if(match)shown++;
+    });
+    emptyTip.hidden=shown>0;
+  });
+
+  /* 点赞 + 收藏 */
+  document.getElementById('charGrid').addEventListener('click',function(e){
+    var like=e.target.closest('.mini-btn.like');
+    if(like){
+      var b=like.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(like.classList.toggle('liked')){
+        b.textContent=n+1;
+      }else{
+        b.textContent=n-1;
+      }
+      return;
+    }
+    var save=e.target.closest('.mini-btn.save');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入束博游戏动漫收藏夹':'已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.getElementById('faqBox').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var panel=item.querySelector('.faq-a');
+    var isOpen=item.classList.contains('open');
+    document.querySelectorAll('#faqBox .faq-item.open').forEach(function(i){
+      if(i!==item){
+        i.classList.remove('open');
+        i.querySelector('.faq-a').style.maxHeight=null;
+      }
+    });
+    if(isOpen){
+      item.classList.remove('open');
+      panel.style.maxHeight=null;
+    }else{
+      item.classList.add('open');
+      panel.style.maxHeight=panel.scrollHeight+'px';
+    }
+  });
+
+  /* 复制链接 + Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给同好吧');
+      }).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制，快分享给同好吧');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
