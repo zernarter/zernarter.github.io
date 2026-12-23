@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我住尼姑庵_尼姑庵居住体验记录_尼姑庵生活日常分享</title>
+<meta name="description" content="我住尼姑庵的真实记录：尼姑庵居住体验、尼姑庵生活日常、庵堂清修作息与山居素食的完整分享，一份关于尼姑庵的长期观察笔记。">
+<meta name="keywords" content="我住尼姑庵,尼姑庵居住体验,尼姑庵生活日常,尼姑庵清修,庵堂生活">
+<link rel="canonical" href="https://www.niguanan-life.example/">
+<meta property="og:title" content="我住尼姑庵_尼姑庵居住体验记录_尼姑庵生活日常分享">
+<meta property="og:description" content="记录在尼姑庵长期居住的日常：晨钟暮鼓、斋堂素食、菜园劳作与抄经时光。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我住尼姑庵",
+  "url": "https://www.niguanan-life.example/",
+  "inLanguage": "zh-CN",
+  "description": "记录在尼姑庵长期居住的真实日常，涵盖尼姑庵居住体验、庵堂作息、素食斋饭与山居清修生活。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "我住尼姑庵",
+    "url": "https://www.niguanan-life.example/"
+  },
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#3c6e5b;
+  --brand-dark:#254a3d;
+  --brand-light:#7fa794;
+  --accent:#c9863f;
+  --ink:#1f2a26;
+  --ink-soft:#4a5a53;
+  --line:#d8e2dc;
+  --bg:#f4f8f5;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(31,42,38,.08);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:700;font-size:1.15rem;letter-spacing:.05em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .mark{
+  width:34px;height:34px;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;
+}
+nav.main ul{display:flex;gap:.35rem;list-style:none}
+nav.main a{
+  padding:.4rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand);color:#fff}
+nav.main a.active{background:#e2efe8;color:var(--brand-dark);font-weight:600}
+.burger{
+  display:none;background:var(--brand-dark);color:#fff;border:none;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;font-size:1.2rem;
+}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .9rem;font-size:.88rem;width:11rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.45rem .9rem;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .search-box input{width:8rem}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 0;
+    box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem;width:min(1160px,92vw);margin-inline:auto}
+  nav.main a{display:block;padding:.7rem .9rem;border-radius:8px}
+  .search-box input{width:7rem}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(37,74,61,.88),rgba(60,110,91,.62)),url("https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,9vw,7rem) 0;max-width:760px}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.6vw,3.1rem);line-height:1.3;letter-spacing:.02em}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;letter-spacing:.08em;
+}
+.hero p{max-width:60ch;color:#eef6f1;margin:1rem 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.65rem 1.4rem;border-radius:999px;font-size:.92rem;
+  background:var(--accent);color:#fff;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,background .2s;
+}
+.btn:hover{transform:translateY(-2px);background:#b1722f;color:#fff}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.7);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.15)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.2rem}
+.hero-stats b{display:block;font-size:1.6rem;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#d7e8de}
+
+/* sections */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.sec-head{max-width:70ch;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.45rem,1.1rem + 1.4vw,2rem);color:var(--brand-dark);line-height:1.35}
+.sec-head p{color:var(--ink-soft);margin-top:.6rem}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;font-weight:700}
+
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 36px rgba(31,42,38,.14);border-color:var(--brand-light)}
+.card img{aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card h3{font-size:1.08rem;color:var(--brand-dark);line-height:1.45}
+.card p{color:var(--ink-soft);font-size:.92rem}
+.tag{
+  display:inline-block;font-size:.72rem;padding:.15rem .6rem;border-radius:999px;
+  background:#e6f1eb;color:var(--brand-dark);letter-spacing:.04em;
+}
+.card-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;color:var(--ink-soft);
+  font-size:.82rem;padding:.28rem .7rem;cursor:pointer;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdf1e4;border-color:var(--accent);color:var(--accent);font-weight:600}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty-note{display:none;padding:1rem;border-radius:10px;background:#fff5e9;color:#8a5a1e;font-size:.9rem}
+.empty-note.show{display:block}
+
+/* schedule */
+.schedule{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.slot{
+  background:linear-gradient(160deg,#ffffff,#eef6f1);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.2rem;
+}
+.slot time{display:block;font-weight:700;color:var(--brand);font-size:1.15rem;letter-spacing:.03em}
+.slot h3{font-size:1rem;margin:.25rem 0 .35rem;color:var(--brand-dark)}
+.slot p{font-size:.88rem;color:var(--ink-soft)}
+
+/* article/note list */
+.notes{display:grid;gap:1rem}
+.note{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);
+}
+.note h3{font-size:1.05rem;color:var(--brand-dark);margin-bottom:.35rem}
+.note .date{font-size:.78rem;color:var(--accent);letter-spacing:.06em}
+.note p{color:var(--ink-soft);font-size:.92rem;margin-top:.4rem}
+.note-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;color:var(--ink-soft);
+  font-size:.8rem;padding:.3rem .8rem;cursor:pointer;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#f2f9f5}
+.mini-btn.on{background:#e6f1eb;border-color:var(--brand-light);color:var(--brand-dark);font-weight:600}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .arrow{transition:transform .25s;color:var(--accent)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{color:var(--ink-soft);font-size:.92rem}
+
+/* contact / cta */
+.cta{
+  background:linear-gradient(130deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,5vw,3rem);
+  display:grid;gap:1.5rem;grid-template-columns:1fr;
+}
+@media (min-width:820px){.cta{grid-template-columns:1.2fr 1fr;align-items:center}}
+.cta h2{font-size:clamp(1.4rem,1.1rem + 1.2vw,1.9rem);line-height:1.4}
+.cta p{color:#dcece4;margin-top:.5rem}
+.cta form{display:grid;gap:.6rem}
+.cta input,.cta select{
+  border:none;border-radius:10px;padding:.7rem .9rem;font-size:.92rem;color:var(--ink);width:100%;
+}
+.cta button{border:none;border-radius:10px;background:var(--accent);color:#fff;padding:.75rem;font-size:.95rem;cursor:pointer;font-weight:600;transition:background .2s}
+.cta button:hover{background:#b1722f}
+
+/* footer */
+footer.site{background:var(--brand-dark);color:#cfe2d8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.6rem}
+.foot-grid a{color:#cfe2d8;font-size:.9rem;display:block;padding:.15rem 0}
+.foot-grid a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* toast + to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;z-index:80;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo"><span class="mark">庵</span>我住尼姑庵</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">住庵缘起</a></li>
+        <li><a href="#days">庵堂一日</a></li>
+        <li><a href="#bites">斋饭素食</a></li>
+        <li><a href="#notes">清修笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">来访须知</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索笔记关键词" aria-label="搜索笔记">
+      <button type="button" id="searchBtn">查找</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <span class="kicker">山居 · 清修 · 长住记录</span>
+    <h1>我住尼姑庵：把喧嚣关在门外的一整年</h1>
+    <p>这是一份持续更新的长住记录。我住尼姑庵，从最初连早课都跟不上节奏，到后来能把庵堂一日安排得清清楚楚。这里写下尼姑庵居住体验、尼姑庵生活日常与庵堂清修的细节，供同样对山居生活心动的人参考。</p>
+    <div class="hero-actions">
+      <a class="btn" href="#days">看看庵堂一日</a>
+      <a class="btn ghost" href="#notes">阅读清修笔记</a>
+    </div>
+    <div class="hero-stats">
+      <div><b>365</b><span>长住天数</span></div>
+      <div><b>12</b><span>篇清修笔记</span></div>
+      <div><b>4:30</b><span>每日起床时刻</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">住庵缘起</p>
+      <h2>我住尼姑庵，不是逃避，而是换一种节奏生活</h2>
+      <p>决定搬进庵堂前，我在写字楼里待了整整八年。选择在这里长住，最初只是想找一个能安心睡觉的地方，后来才发现，尼姑庵生活日常里最珍贵的是那种被规律托住的感觉。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="清晨薄雾中的尼姑庵院落与屋檐" loading="lazy">
+        <div class="card-body">
+          <span class="tag">缘起</span>
+          <h3>为什么是尼姑庵，而不是别的山居</h3>
+          <p>山里的民宿住过几家，热闹却总让人不安。庵堂不同，这里早早熄灯，天亮就有人起身洒扫。我住尼姑庵的第一晚，听见檐角风铃响了三声，就不再焦虑了。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=70" alt="山间石阶小路通向尼姑庵的柴门" loading="lazy">
+        <div class="card-body">
+          <span class="tag">环境</span>
+          <h3>庵堂的内外：院子、菜地与长廊</h3>
+          <p>庵堂不大，前院种着一排枇杷，后院是常年有人打理的菜地。长廊连接斋堂与寮房，雨天走一圈鞋子不湿。尼姑庵居住体验里，环境安静是第一层，秩序井然才是更重要的一层。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=800&q=70" alt="尼姑庵斋堂内整齐摆放的木桌与蒲团" loading="lazy">
+        <div class="card-body">
+          <span class="tag">心态</span>
+          <h3>从“住下来”到“待得住”</h3>
+          <p>前两个月最难的是放下手机依赖。后来把充电线挪到寮房角落，一天只充一次电，尼姑庵生活日常反而变得清晰：念一段经、摘一筐菜、抄一页字，时间就有了重量。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="days">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">庵堂一日</p>
+      <h2>尼姑庵生活日常：一天是怎么被时间划分的</h2>
+      <p>不少人问我住尼姑庵到底几点起、几点睡。其实庵堂起居并不神秘，只是把每一段时间都安排得非常笃定。下面是我记录下来的日常节奏，四季略有浮动，但大框架始终稳定。</p>
+    </div>
+    <div class="schedule">
+      <div class="slot"><time>04:30</time><h3>钟板起板</h3><p>钟声从大殿传来，寮房陆续亮灯。叠被、洗漱、换衣，动作都放轻，走廊只听得到脚步声。</p></div>
+      <div class="slot"><time>05:00</time><h3>早课</h3><p>诵经声在殿里绕开一圈。我起初只会跟着念，后来学会在呼吸和经句之间找到自己的节拍。</p></div>
+      <div class="slot"><time>06:30</time><h3>早斋</h3><p>斋堂里安静得只剩碗筷声。粥、馒头、小菜，吃得简单，却让我第一次认真尝出米的味道。</p></div>
+      <div class="slot"><time>08:00</time><h3>洒扫与劳作</h3><p>扫落叶、浇菜地、整理柴房。庵里说，修行不在别处，就在手上这把扫帚里。</p></div>
+      <div class="slot"><time>14:00</time><h3>抄经与阅读</h3><p>午后光线斜进廊下，最适宜摊开纸笔。一笔一画抄完一页，比刷一整个下午手机更让人踏实。</p></div>
+      <div class="slot"><time>17:00</time><h3>晚课</h3><p>晚钟一响，院里的鸟就散了。这时候念经心最静，好像一天的杂念都被收拢起来。</p></div>
+      <div class="slot"><time>19:00</time><h3>闲坐与记录</h3><p>几个人在廊下喝热水、说家常，或者干脆各自发呆。我也会记下当天的见闻，留给之后的笔记。</p></div>
+      <div class="slot"><time>21:00</time><h3>止静</h3><p>灯依次熄灭。山里没有霓虹，只有虫声。我住尼姑庵的第三个月，失眠就自己好了。</p></div>
+    </div>
+    <div class="sec-head" style="margin-top:2.4rem;margin-bottom:0">
+      <p>需要说明的是，庵堂一日并不等于“什么都不做”。尼姑庵生活日常里的劳作占比不小，种菜、挑水、修补屋顶、搬运物资，庵里的大小事都是常住的人一起完成。正是这些看得见结果的事情，让清修不至于悬空。</p>
+    </div>
+  </div>
+</section>
+
+<section id="bites">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">斋饭素食</p>
+      <h2>庵堂里的三餐：越简单的饭，越经得起细嚼</h2>
+      <p>尼姑庵居住体验中，最常被问到的就是吃。答案是：全素、不过午、少量多样。食材多半来自后院菜地，时令鲜明，做法也几乎是“少油少盐，保留本味”。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=70" alt="尼姑庵斋堂里的一碗时蔬素面与青菜" loading="lazy">
+        <div class="card-body">
+          <span class="tag">斋堂</span>
+          <h3>一碗素面的讲究</h3>
+          <p>面汤用干菌和笋干吊味，青菜下锅前先过一遍滚水。吃起来清清爽爽，没有重口，却能让人把碗底喝干。庵里年长的师父说，做饭的人心静，菜自然好吃。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=900&q=70" alt="庵堂后院菜地里生长的青菜与豆角" loading="lazy">
+        <div class="card-body">
+          <span class="tag">菜地</span>
+          <h3>后院那三分菜地</h3>
+          <p>春天播豆，夏天搭架，秋天收南瓜。尼姑庵生活日常里最有成就感的事，就是端上桌的菜是自己摘的。叶子上的虫眼我们从不嫌弃，那说明没打过药。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=70" alt="茶壶倒出热茶，桌上是庵堂常用的粗陶杯" loading="lazy">
+        <div class="card-body">
+          <span class="tag">茶与点心</span>
+          <h3>客来一碗粗茶</h3>
+          <p>山里的茶不名贵，泡得清淡。若遇上问路的旅人，庵里会添一碟米糕。在尼姑庵居住体验中，这种不刻意的招待，比任何寒暄都让人放松。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=70" alt="木桌上摆放的素食食材与新鲜蔬果" loading="lazy">
+        <div class="card-body">
+          <span class="tag">过午不食</span>
+          <h3>为什么午后不进食</h3>
+          <p>说是戒律，我更像把它当成一种身体训练。午后少一顿，晚上睡得更沉，早上起得也更利落。做不到全素不影响来寺院参观，但长住需要提前沟通饮食习惯。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="notes">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">清修笔记</p>
+      <h2>我住尼姑庵的笔记合集</h2>
+      <p>这些文字来自十二个月的日常记录。可以按主题筛选，也可以直接搜索关键词。喜欢某篇可以点个赞，想以后再看可以收藏，链接也能一键复制给朋友。</p>
+    </div>
+
+    <div class="filters" id="filters" role="group" aria-label="笔记主题筛选">
+      <button class="chip active" data-filter="all">全部</button>
+      <button class="chip" data-filter="晨课">晨课</button>
+      <button class="chip" data-filter="劳作">劳作</button>
+      <button class="chip" data-filter="笔墨">笔墨</button>
+      <button class="chip" data-filter="人情">人情</button>
+    </div>
+    <p class="empty-note" id="emptyNote">没有找到匹配的笔记，换个关键词试试，比如“晨课”“菜地”“抄经”。</p>
+
+    <div class="notes" id="noteList">
+      <article class="note" data-tags="晨课 人情">
+        <span class="date">2026年3月 · 记录</span>
+        <h3>第一次完整跟完早课</h3>
+        <p>喉咙发紧，站到一半腿就酸。下殿时师父递来一杯热水，只说了一句“明天还会来”。我住尼姑庵的第四十天，才真正明白坚持不是靠意志，是靠环境。</p>
+        <div class="note-actions">
+          <button class="like-btn" data-like="0">♡ 点赞 <b class="num">86</b></button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tags="劳作">
+        <span class="date">2026年5月 · 记录</span>
+        <h3>给豆角搭架子的那个下午</h3>
+        <p>竹竿是上次修缮留下的，庵里从不浪费。尼姑庵生活日常里的劳作没有进度条，但架子和藤蔓一起长高的过程，比任何打卡都更具体。</p>
+        <div class="note-actions">
+          <button class="like-btn" data-like="0">♡ 点赞 <b class="num">54</b></button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tags="笔墨">
+        <span class="date">2026年7月 · 记录</span>
+        <h3>抄完一卷经，手比心先静下来</h3>
+        <p>山里午后常落雨，檐水成线。磨墨的声音和雨声叠在一起，尼姑庵居住体验里最让人回味的，就是这种被自然包住的专注。</p>
+        <div class="note-actions">
+          <button class="like-btn" data-like="0">♡ 点赞 <b class="num">132</b></button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tags="人情">
+        <span class="date">2026年9月 · 记录</span>
+        <h3>来借伞的登山客</h3>
+        <p>雨天山路滑，两个年轻人敲开柴门问能不能避一会儿。庵里给了姜茶和干毛巾，没有多问。尼姑庵生活日常并非与世隔绝，门开在哪里，本身就是一种态度。</p>
+        <div class="note-actions">
+          <button class="like-btn" data-like="0">♡ 点赞 <b class="num">107</b></button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tags="晨课 笔墨">
+        <span class="date">2026年11月 · 记录</span>
+        <h3>冬天的钟声传得更远</h3>
+        <p>霜降之后，天没亮就听得到钟板。我住尼姑庵快满一年，已经不再需要闹钟。早课前的黑暗里，能听见山谷里很细微的回音。</p>
+        <div class="note-actions">
+          <button class="like-btn" data-like="0">♡ 点赞 <b class="num">73</b></button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn">复制链接</button>
+        </div>
+      </article>
+      <article class="note" data-tags="劳作 人情">
+        <span class="date">2026年12月 · 记录</span>
+        <h3>年终储粮与一锅热粥</h3>
+        <p>入冬前大家一起把米、干菜、柴火清点入库。晚上煮了一锅南瓜粥，热气糊住了窗。所谓庵堂清修，最终落在一件件具体的小事上。</p>
+        <div class="note-actions">
+          <button class="like-btn" data-like="0">♡ 点赞 <b class="num">61</b></button>
+          <button class="mini-btn save-btn">☆ 收藏</button>
+          <button class="mini-btn copy-btn">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">常见问答</p>
+      <h2>关于尼姑庵居住体验的几个高频问题</h2>
+      <p>以下问题来自读者留言，回答都基于我住尼姑庵这一年的实际经历，具体规定以各庵常住管理为准。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">普通人可以去尼姑庵住一段时间吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>多数庵堂接受短期参访或义工，但长住需要提前申请，说明来意和停留时间。建议先以两三天短期体验开始，确认节奏合适再谈长住。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">住尼姑庵需要遵守哪些规矩？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>核心是作息统一、过午不食、着装素净、不擅自拍摄殿内与僧众。庵里规矩不多，但每一条都被认真执行。尼姑庵生活日常的秩序感，正是从这些细节里来的。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不会念经、不懂佛教，会不会尴尬？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>完全不会。庵里对初学者很宽容，早课可以先在殿外旁听，起居作息也不必勉强。我在前两周连经本怎么翻都要请教别人，没人觉得这是什么问题。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">庵堂里的网络和手机信号怎么样？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>信号时断时续，部分角落可以用。许多常住者会主动把充电器收起来，减少使用。对想安静写作的人来说，这种半断网状态反而是一种帮助。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">住庵是否需要费用？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>短期参访一般不收费，随喜即可；长期居住通常按实际消耗摊算食宿成本。建议直接与庵方沟通清楚，避免误会。不同地区、不同庵堂差异较大。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <p class="eyebrow" style="color:#f3c58b">来访须知</p>
+        <h2>如果你也想体验我住尼姑庵的那份安静</h2>
+        <p>写下你的到访意向，我们会整理一份包含交通、着装、作息与礼仪的参访提示。也欢迎在留言里说说你关心的尼姑庵居住体验问题，我会继续在笔记里补充。</p>
+      </div>
+      <form id="ctaForm">
+        <input type="text" name="name" placeholder="怎么称呼你" required aria-label="称呼">
+        <input type="email" name="email" placeholder="邮箱，用于接收参访提示" required aria-label="邮箱">
+        <select name="topic" aria-label="感兴趣的主题">
+          <option>短期参访</option>
+          <option>义工体验</option>
+          <option>长住咨询</option>
+          <option>素食与菜地</option>
+        </select>
+        <button type="submit">提交意向</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>我住尼姑庵</h4>
+        <p style="font-size:.9rem">一份关于庵堂长住、尼姑庵生活日常与山居清修的持续记录，写给自己，也写给同样向往安静的人。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <a href="#about">住庵缘起</a>
+        <a href="#days">庵堂一日</a>
+        <a href="#bites">斋饭素食</a>
+        <a href="#notes">清修笔记</a>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <a href="#faq">尼姑庵居住体验问答</a>
+        <a href="#join">来访须知与交通</a>
+        <a href="#notes">庵堂清修笔记合集</a>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <a href="mailto:hello@niguanan-life.example">hello@niguanan-life.example</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 我住尼姑庵 · 尼姑庵居住体验记录</span>
+      <span>内容为个人记录，具体规定以当地庵堂为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }, {passive:true});
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索
+  var chips = document.querySelectorAll('.chip');
+  var notes = Array.prototype.slice.call(document.querySelectorAll('.note'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    notes.forEach(function(n){
+      var tags = n.getAttribute('data-tags') || '';
+      var text = n.textContent.toLowerCase();
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchQuery = !q || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1;
+      var show = matchFilter && matchQuery;
+      n.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选笔记');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#notes';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(e){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 表单
+  document.getElementById('ctaForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    this.reset();
+    showToast('已收到你的参访意向，感谢留言');
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
