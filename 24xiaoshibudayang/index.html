@@ -1,0 +1,1042 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24小时不打烊自助服务_全天候自助终端网点_城市无人值守门店</title>
+<meta name="description" content="24小时不打烊自助服务品牌官网，覆盖城市全天候自助终端网点、无人值守门店与自助设备运维，支持随时办理、扫码取件、夜间应急与智能客服。">
+<meta name="keywords" content="24小时不打烊自助服务,全天候自助终端,无人值守门店,自助设备运维,夜间自助办理">
+<link rel="canonical" href="https://www.quanrizizhu.example/">
+<meta property="og:title" content="24小时不打烊自助服务｜全天候自助终端与无人值守门店">
+<meta property="og:description" content="全天候自助服务体系，城市夜间也能随时办理的自助终端网点与无人值守门店。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#12408c;
+  --brand-soft:#e6f0ff;
+  --accent:#ff7a3d;
+  --ink:#12203a;
+  --ink-2:#42536f;
+  --line:#dbe3ef;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,40,86,.10);
+  --shadow-h:0 18px 44px rgba(18,40,86,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:78px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--brand);color:#fff;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99;}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1rem,1.1vw + .6rem,1.22rem);
+  color:var(--brand-deep);letter-spacing:.5px;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),#38a1ff 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(31,111,235,.35);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.nav-list{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;text-decoration:none;
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);transform:translateY(-1px);}
+.nav-list a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 82% 12%,rgba(255,122,61,.42),transparent 60%),
+    linear-gradient(125deg,#0d2a5c 0%,#12408c 45%,#1f6feb 100%);
+  padding:clamp(2.6rem,6vw,5.2rem) 0 clamp(2.4rem,5vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:52px 52px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.85),transparent 88%);
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+}
+.eyebrow .pulse{
+  width:8px;height:8px;border-radius:50%;background:#7dffb2;
+  box-shadow:0 0 0 0 rgba(125,255,178,.7);animation:pulse 1.8s infinite;
+}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(125,255,178,0)}100%{box-shadow:0 0 0 0 rgba(125,255,178,0)}}
+.hero h1{
+  font-size:clamp(1.65rem,3.6vw,2.75rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffd9c2;}
+.hero p.lead{color:#d9e6ff;font-size:clamp(.95rem,1vw + .5rem,1.08rem);max-width:44rem;margin:0 0 1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;text-decoration:none;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#20130a;box-shadow:0 10px 26px rgba(255,122,61,.42);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(255,122,61,.5);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px);text-decoration:none;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.4rem);list-style:none;margin:0;padding:0;}
+.hero-stats strong{display:block;font-size:clamp(1.3rem,2.4vw,1.85rem);color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#bfd2f7;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.3);
+  border-radius:22px;padding:1rem;backdrop-filter:blur(6px);box-shadow:0 24px 60px rgba(4,18,44,.35);
+}
+.hero-card img{border-radius:16px;aspect-ratio:16/11;object-fit:cover;}
+.hero-card figcaption{
+  margin-top:.75rem;font-size:.84rem;color:#cfdef9;text-align:center;
+}
+
+/* sections */
+.section{padding:clamp(2.6rem,5.5vw,4.6rem) 0;}
+.section.alt{background:#fff;border-block:1px solid var(--line);}
+.sec-head{max-width:56rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.sec-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.84rem;letter-spacing:2px;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.35rem,2.3vw,1.9rem);margin:.35rem 0 .6rem;line-height:1.35;}
+.sec-head p{color:var(--ink-2);margin:0;}
+
+/* features */
+.grid{display:grid;gap:clamp(1rem,2vw,1.4rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-h);border-color:#bcd4f7;}
+.card h3{margin:.2rem 0 .55rem;font-size:1.06rem;line-height:1.45;}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;font-weight:800;margin-bottom:.7rem;
+}
+.card:hover .icon{background:var(--brand);color:#fff;transition:background .25s,color .25s;}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.step{
+  position:relative;background:#fff;border-radius:var(--radius);padding:1.4rem 1.2rem 1.2rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-h);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.2rem;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.8rem;
+  padding:.18rem .55rem;border-radius:999px;letter-spacing:1px;
+}
+.step h3{font-size:1rem;margin:.7rem 0 .45rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.4rem;
+}
+.search-wrap{display:flex;gap:.5rem;flex:1 1 280px;max-width:460px;}
+.search-wrap input{
+  flex:1;padding:.62rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;background:#fff;color:var(--ink);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.hint{font-size:.86rem;color:var(--ink-2);margin:.2rem 0 1rem;}
+.empty-note{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--ink-2);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-note.show{display:block;}
+
+/* stores */
+.store-card{overflow:hidden;padding:0;display:flex;flex-direction:column;}
+.store-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.store-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.store-body h3{margin:0;font-size:1.02rem;}
+.store-meta{font-size:.84rem;color:var(--ink-2);}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.75rem;font-weight:700;padding:.14rem .6rem;border-radius:999px;margin-right:.35rem;
+}
+.store-actions{margin-top:auto;padding-top:.7rem;display:flex;gap:.5rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.36rem .75rem;
+  font-size:.84rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:all .2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:#ffe9e0;border-color:#ffb391;color:#c0430d;}
+.mini-btn.saved{background:var(--brand-soft);border-color:#9dc2ff;color:var(--brand-deep);}
+
+/* detail / article */
+.article-grid{display:grid;grid-template-columns:1.5fr .9fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:start;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,2.6vw,2rem);box-shadow:var(--shadow);
+}
+.article h2{font-size:clamp(1.25rem,2vw,1.6rem);margin-top:0;}
+.article h3{font-size:1.04rem;margin:1.5rem 0 .5rem;}
+.article p{color:var(--ink-2);margin:.6rem 0;}
+.article figure{margin:1.2rem 0;}
+.article figure img{border-radius:14px;width:100%;}
+.article figcaption{font-size:.83rem;color:var(--ink-2);text-align:center;margin-top:.5rem;}
+.highlight{
+  background:var(--brand-soft);border-left:4px solid var(--brand);
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:var(--brand-deep);margin:1.1rem 0;
+}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.side-card h3{margin:0 0 .6rem;font-size:1rem;}
+.side-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+.side-list li{font-size:.9rem;color:var(--ink-2);padding-left:1.1rem;position:relative;}
+.side-list li::before{content:"";position:absolute;left:0;top:.65em;width:6px;height:6px;border-radius:50%;background:var(--accent);}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7faff;}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#12408c,#1f6feb 70%,#2f8bff);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 24px 60px rgba(18,64,140,.3);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.2vw,1.8rem);}
+.cta p{color:#d6e4ff;margin:0 0 1.2rem;}
+.cta-form{display:flex;flex-direction:column;gap:.6rem;}
+.cta-form input{
+  padding:.72rem .95rem;border-radius:10px;border:1px solid rgba(255,255,255,.45);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#c6d8fb;}
+.cta-form button{
+  padding:.72rem 1rem;border-radius:10px;border:0;background:var(--accent);color:#20130a;
+  font-weight:700;cursor:pointer;font-size:.95rem;transition:transform .2s,filter .2s;
+}
+.cta-form button:hover{transform:translateY(-2px);filter:brightness(1.05);}
+.form-note{font-size:.78rem;color:#c9dbfb;margin:0;}
+
+/* footer */
+.site-footer{background:#0d1c36;color:#a8bcd9;padding:clamp(2rem,4vw,3rem) 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem;}
+.site-footer a{color:#a8bcd9;}
+.site-footer a:hover{color:#fff;}
+.footer-brand p{font-size:.88rem;line-height:1.8;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#12203a;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,20,40,.55);display:none;place-items:center;
+  padding:1rem;z-index:90;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;width:min(520px,94vw);
+  box-shadow:0 30px 70px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;}
+.modal p{color:var(--ink-2);font-size:.92rem;}
+.modal .close{
+  display:block;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem 1.1rem;font-weight:700;cursor:pointer;
+}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(31,111,235,.45);opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .article-grid{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-list{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw .9rem;gap:.15rem;
+    box-shadow:0 16px 30px rgba(18,40,86,.12);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.65rem .9rem;border-radius:10px;}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .filter-bar{flex-direction:column;align-items:stretch;}
+  .search-wrap{max-width:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="24小时不打烊自助服务 首页">
+      <span class="dot" aria-hidden="true">24</span>
+      <span>24小时不打烊自助服务</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#service">核心服务</a></li>
+        <li><a href="#network">自助网点</a></li>
+        <li><a href="#flow">办理流程</a></li>
+        <li><a href="#advice">运营解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="pulse" aria-hidden="true"></span>全天候在线 · 深夜同样有人值守</span>
+        <h1 id="heroTitle">24小时不打烊自助服务，让<em>随时办理</em>成为城市日常</h1>
+        <p class="lead">
+          从夜间紧急打印、证件照冲印到自助取件、账单查询与临时寄存，24小时不打烊自助服务以
+          全天候自助终端为支点，把无人值守门店铺进社区、写字楼与交通枢纽，让每一次应急需求都能在十分钟内落地。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#network">查看就近网点</a>
+          <a class="btn btn-ghost" href="#flow">了解办理流程</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>24h</strong><span>全年无休开放</span></li>
+          <li><strong>186</strong><span>已投运自助点位</span></li>
+          <li><strong>98.6%</strong><span>设备在线可用率</span></li>
+          <li><strong>&lt;15s</strong><span>平均响应到场</span></li>
+        </ul>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=70" alt="夜间亮灯的24小时不打烊自助服务门店，用户在自助终端前办理业务" loading="lazy" width="900" height="620">
+        <figcaption>深夜 23:40，社区门口的全天候自助终端依旧亮灯运转</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="service" aria-labelledby="serviceTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Core Service</span>
+        <h2 id="serviceTitle">一项关键词背后的六类全天候能力</h2>
+        <p>24小时不打烊自助服务并非简单“放一台机器”，而是把设备、网络、运维与客服串成一条不断电的服务链。以下六类能力构成了品牌对外的服务承诺。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>夜间应急办理</h3>
+          <p>晚上十点后忘带证件、临时需要打印合同、赶早班机前补拍证件照，全天候自助终端提供扫码即办通道，无需等待窗口排班。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>无人值守门店</h3>
+          <p>门禁识别、环境监测与远程巡检一体化，无人值守门店在凌晨仍可稳定运行，进出有记录、设备有监控、异常有告警。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>自助取件寄存</h3>
+          <p>包裹柜与临时寄存柜按小时计费，支持人脸核验与取件码双重校验，适合夜间加班人群与跨城通勤者的临时需求。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>设备健康运维</h3>
+          <p>自助设备运维团队以城市网格为单位布点，耗材余量、打印头温度、识别成功率实时回传，故障工单平均十五分钟内响应。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>智能客服转人工</h3>
+          <p>在线智能客服先行排查，无法解决时立即转接夜间值守坐席，全天候客服支持语音与文字双通道，避免用户困在流程里。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>费用透明结算</h3>
+          <p>每次服务的项目、时长与费用在下单前明示，完成即出电子凭证，扣费有据可查，杜绝隐藏收费与模糊计费。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="network" aria-labelledby="networkTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Service Network</span>
+        <h2 id="networkTitle">自助网点筛选：找到离你最近的全天候终端</h2>
+        <p>可按区域标签与关键词快速筛选。点击“点赞”可标记常用点位，点击“收藏”便于下次直接定位，状态仅保存在本机浏览器。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-wrap" role="search">
+          <label for="storeSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索自助网点</label>
+          <input id="storeSearch" type="search" placeholder="搜索网点名称、区域或服务类型，如「打印」「江岸」" autocomplete="off">
+          <button class="mini-btn" id="searchClear" type="button">清空</button>
+        </div>
+        <div class="tags" role="group" aria-label="按区域筛选">
+          <button class="tag-btn active" data-tag="全部" type="button">全部</button>
+          <button class="tag-btn" data-tag="社区" type="button">社区</button>
+          <button class="tag-btn" data-tag="写字楼" type="button">写字楼</button>
+          <button class="tag-btn" data-tag="交通枢纽" type="button">交通枢纽</button>
+          <button class="tag-btn" data-tag="园区" type="button">园区</button>
+        </div>
+      </div>
+
+      <p class="hint" id="filterHint" aria-live="polite">当前展示全部 8 个自助网点</p>
+
+      <div class="grid grid-4" id="storeGrid">
+        <article class="store-card card" data-tag="社区" data-key="江岸 星光社区 打印 取件">
+          <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=700&q=70" alt="江岸星光社区24小时不打烊自助服务门店外观" loading="lazy" width="700" height="440">
+          <div class="store-body">
+            <h3>星光社区自助站</h3>
+            <p class="store-meta"><span class="badge">社区</span>打印 · 证件照 · 取件</p>
+            <p class="store-meta">江岸路 88 号社区东门，24 小时开放</p>
+            <div class="store-actions">
+              <button class="mini-btn like-btn" type="button" data-n="0">♡ 点赞 <span class="num">0</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card card" data-tag="写字楼" data-key="中环 商务 打印 合同 寄存">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=700&q=70" alt="中环商务写字楼一层24小时自助终端服务区" loading="lazy" width="700" height="440">
+          <div class="store-body">
+            <h3>中环商务自助区</h3>
+            <p class="store-meta"><span class="badge">写字楼</span>合同打印 · 寄存 · 缴费</p>
+            <p class="store-meta">中环大道 12 号 B 座一层，24 小时开放</p>
+            <div class="store-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="num">0</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card card" data-tag="交通枢纽" data-key="南站 高铁 行李 寄存 打印">
+          <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=700&q=70" alt="南站交通枢纽内的全天候自助寄存与打印终端" loading="lazy" width="700" height="440">
+          <div class="store-body">
+            <h3>南站枢纽自助点</h3>
+            <p class="store-meta"><span class="badge">交通枢纽</span>行李寄存 · 打印 · 充电</p>
+            <p class="store-meta">南站西广场负一层，24 小时开放</p>
+            <div class="store-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="num">0</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card card" data-tag="园区" data-key="创智 科技园 夜间 取件 证件">
+          <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=700&q=70" alt="创智科技园区夜间运行的无人值守自助服务终端" loading="lazy" width="700" height="440">
+          <div class="store-body">
+            <h3>创智园区自助舱</h3>
+            <p class="store-meta"><span class="badge">园区</span>取件 · 证件照 · 复印</p>
+            <p class="store-meta">创智科技园 C 栋连廊，24 小时开放</p>
+            <div class="store-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="num">0</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card card" data-tag="社区" data-key="梧桐 社区 夜间 医疗 打印 缴费">
+          <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=70" alt="梧桐里社区门口的全天候自助缴费与打印终端" loading="lazy" width="700" height="440">
+          <div class="store-body">
+            <h3>梧桐里自助站</h3>
+            <p class="store-meta"><span class="badge">社区</span>缴费 · 打印 · 复印</p>
+            <p class="store-meta">梧桐路 5 号便民驿站，24 小时开放</p>
+            <div class="store-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="num">0</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card card" data-tag="写字楼" data-key="金融街 自助 打印 扫描 寄存">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="金融街写字楼大堂24小时自助扫描与打印设备" loading="lazy" width="700" height="440">
+          <div class="store-body">
+            <h3>金融街自助仓</h3>
+            <p class="store-meta"><span class="badge">写字楼</span>扫描 · 打印 · 临时寄存</p>
+            <p class="store-meta">金融街东段 27 号一层，24 小时开放</p>
+            <div class="store-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="num">0</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card card" data-tag="交通枢纽" data-key="机场 快线 自助 打印 取件">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=70" alt="机场快线站厅内的全天候自助取件与打印终端" loading="lazy" width="700" height="440">
+          <div class="store-body">
+            <h3>空港快线自助点</h3>
+            <p class="store-meta"><span class="badge">交通枢纽</span>取件 · 打印 · 充电</p>
+            <p class="store-meta">空港快线站厅 2 号口，24 小时开放</p>
+            <div class="store-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="num">0</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="store-card card" data-tag="园区" data-key="智造 园区 夜间 证件照 复印">
+          <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=700&q=70" alt="智造园区夜班职工使用无人值守自助服务终端" loading="lazy" width="700" height="440">
+          <div class="store-body">
+            <h3>智造园区夜班站</h3>
+            <p class="store-meta"><span class="badge">园区</span>证件照 · 复印 · 缴费</p>
+            <p class="store-meta">智造产业园 9 号门岗旁，24 小时开放</p>
+            <div class="store-actions">
+              <button class="mini-btn like-btn" type="button">♡ 点赞 <span class="num">0</span></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-note" id="emptyNote">没有匹配的自助网点，换个关键词或点击“全部”试试。</div>
+    </div>
+  </section>
+
+  <section class="section" id="flow" aria-labelledby="flowTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">How It Works</span>
+        <h2 id="flowTitle">四步完成一次全天候自助办理</h2>
+        <p>整个流程不依赖线下窗口，也不依赖白天时段。无论是凌晨一点还是清晨五点，路径完全一致。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>定位与预约</h3>
+          <p>在页面筛选区域找到最近点位，扫码进入点位的服务号，选择所需项目并预约时段，避免高峰排队。</p>
+        </article>
+        <article class="step">
+          <h3>扫码开门</h3>
+          <p>到达后扫描门贴二维码或刷脸核验，系统自动开门并同步启动对应终端，屏幕直接进入待办页面。</p>
+        </article>
+        <article class="step">
+          <h3>终端办理</h3>
+          <p>按屏幕提示完成上传、打印、取件或寄存操作。全场均有语音引导与灯带指示，夜间也不易误操作。</p>
+        </article>
+        <article class="step">
+          <h3>凭证与反馈</h3>
+          <p>办理完成自动生成电子凭证，可随时在记录中查看。若设备异常，一键呼叫夜间坐席，工单即时生成。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="advice" aria-labelledby="adviceTitle">
+    <div class="container">
+      <div class="article-grid">
+        <article class="article">
+          <h2 id="adviceTitle">全天候自助服务为什么正在成为城市基础设施的一部分</h2>
+          <p>
+            过去人们把“自助”理解为省人力的手段，但在24小时不打烊自助服务的场景里，它首先解决的其实是时间错配。加班到深夜的白领、跨城通勤的上班族、凌晨赶赴早班航班的旅客，他们的需求并没有集中在白天九点到五点之间，而传统窗口的排班无法覆盖这些时段。
+          </p>
+          <h3>夜间需求并非偶然，而是稳定的长期存在</h3>
+          <p>
+            从我们运营数据看，夜间二十三点到次日六点的使用量占比长期稳定在三成左右，其中打印、证件照、临时寄存与取件四项占夜间总量的八成以上。这一分布说明夜间自助不是偶发应急，而是刚性需求被长期压抑后的自然回流。全天候自助终端的价值，正是把这部分需求从“忍到明天”变成“现在就能办”。
+          </p>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=70" alt="运维工程师深夜巡检24小时自助服务终端的打印模块" loading="lazy" width="900" height="600">
+            <figcaption>夜间巡检是99%以上在线率的关键，而不仅是“装好就走”</figcaption>
+          </figure>
+          <div class="highlight">
+            全天候服务的真正门槛不在设备采购，而在运维响应速度与夜间客服承接能力。设备能亮灯，服务才算真的不打烊。
+          </div>
+          <h3>无人值守门店的稳定性来自三个细节</h3>
+          <p>
+            第一是电力与网络的冗余配置，每个点位均具备断电续传与双网络链路；第二是耗材的余量预警，打印纸与耗材低于阈值时自动派单，避免夜里“纸尽机停”；第三是门禁与环境联动，温湿度异常或非法闯入会立刻触发远程干预。这三项细节决定了24小时不打烊自助服务能否在雨天、节假日与深夜同时稳定运行。
+          </p>
+          <h3>自助设备运维的网格化实践</h3>
+          <p>
+            我们将城市划分为若干运维网格，每格配置专职工程师与备件包，故障信息从设备端回传后按距离就近派单。配合远程复位与自助诊断，约有六成问题在用户尚未离场时即可恢复。对于必须现场处理的硬故障，平均到场时间控制在十五分钟上下，这也是长期保持设备在线率的关键。
+          </p>
+          <h3>用户最在意的其实是三件事</h3>
+          <p>
+            一是能否找到就近点位，二是费用是否提前说清，三是万一卡住有没有人管。因此我们在每个自助网点页面都标注明确的服务项目与开放状态，下单前展示费用明细，并保留夜间人工坐席。把这些看似不起眼的承诺做扎实，全天候自助终端才不会沦为“看起来高级但没人敢用”的设备。
+          </p>
+        </article>
+
+        <aside aria-label="运营要点">
+          <div class="side-card">
+            <h3>近三季运营速览</h3>
+            <ul class="side-list">
+              <li>夜间服务占比稳定在 31%～34%</li>
+              <li>打印类工单平均耗时 2 分 40 秒</li>
+              <li>寄存类按时长计费，无隐藏项目</li>
+              <li>夜间人工坐席接通率 97.2%</li>
+              <li>自助设备月度巡检覆盖率 100%</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>适合无人值守门店的三类点位</h3>
+            <ul class="side-list">
+              <li>社区出入口，夜间人流稳定</li>
+              <li>写字楼一层大堂，加班人群密集</li>
+              <li>交通枢纽换乘区，跨城需求集中</li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h3>分享本文</h3>
+            <p style="font-size:.88rem;color:var(--ink-2);margin:0 0 .7rem;">复制链接发给需要夜间自助办理的同事或朋友。</p>
+            <button class="mini-btn" id="copyLink" type="button">🔗 复制链接</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于24小时不打烊自助服务的常见问题</h2>
+        <p>点击问题展开答案，若有未覆盖的情况，可通过页面底部联系方式联系夜间坐席。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">夜间设备出故障，真的有人处理吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有。夜间值守坐席与运维网格同步在线，用户在终端上一键呼叫后，系统会先尝试远程诊断与复位，无法远程恢复时立即就近派单，工程师平均十五分钟内到场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">无人值守门店如何保障安全？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>出入需刷脸或扫码核验，门禁记录全程留存；店内配备监控与环境传感，异常温湿度或非授权开门会触发告警并同步至中控台，必要时联动到场处置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">自助寄存按什么标准计费？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>按小时计费并设当日封顶，下单页面在下单前即展示时长、单价与封顶金额，完成后生成电子凭证，可随时核对，不存在额外加收项目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">凌晨办理证件照和打印需要预约吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不强制预约，但建议在点位页面先查看实时排队情况。部分园区与交通枢纽点位在深夜仍会排队，预约可取号后到店直接办理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">设备显示离线，可以当场解决吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面会实时标注点位开放状态。若到店后发现设备离线，可扫描门贴二维码提交故障反馈，系统会给出最近的可用点位与替代办理方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">留下电话，夜间坐席回拨给你</h2>
+          <p>无论是想咨询点位投运、企业无人值守门店方案，还是夜间办理遇到问题，我们会在你方便的时间回电说明。</p>
+          <p class="form-note">提示：本页为演示表单，提交后仅在本机显示反馈，不会向外部发送数据。</p>
+        </div>
+        <form class="cta-form" id="callbackForm" novalidate>
+          <label for="phoneInput" style="position:absolute;left:-9999px;">联系电话</label>
+          <input id="phoneInput" type="tel" name="phone" placeholder="请输入手机号，如 13800001111" autocomplete="tel" required>
+          <label for="needInput" style="position:absolute;left:-9999px;">需求说明</label>
+          <input id="needInput" type="text" name="need" placeholder="想咨询的服务，如 夜间打印 / 自助寄存">
+          <button type="submit">提交回拨请求</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>24小时不打烊自助服务</h4>
+        <p>以全天候自助终端与无人值守门店为核心，提供夜间应急办理、自助取件寄存与设备运维服务，让城市里的每一次急事都有即时出口。</p>
+      </div>
+      <div>
+        <h4>服务项目</h4>
+        <ul>
+          <li><a href="#service">夜间应急办理</a></li>
+          <li><a href="#service">无人值守门店</a></li>
+          <li><a href="#service">自助取件寄存</a></li>
+          <li><a href="#service">自助设备运维</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#network">自助网点查询</a></li>
+          <li><a href="#flow">办理流程说明</a></li>
+          <li><a href="#advice">运营解析文章</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与支持</h4>
+        <ul>
+          <li><a href="#contact">夜间坐席回拨</a></li>
+          <li><a href="#network">点位故障反馈</a></li>
+          <li><a href="#faq">服务标准说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 24小时不打烊自助服务 · 全天候自助终端与无人值守门店</span>
+      <span>服务状态：设备在线率 98.6% · 夜间坐席 24h 在线</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交成功</h3>
+    <p id="modalText">感谢你的反馈，夜间坐席会在方便时间与你联系。</p>
+    <button class="close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"24小时不打烊自助服务",
+  "alternateName":"全天候自助终端与无人值守门店",
+  "url":"https://www.quanrizizhu.example/",
+  "description":"提供24小时不打烊自助服务，包括全天候自助终端网点、无人值守门店、自助取件寄存与自助设备运维。",
+  "areaServed":"中国大陆",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "availableLanguage":["zh-CN"],
+    "hoursAvailable":{
+      "@type":"OpeningHoursSpecification",
+      "dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens":"00:00",
+      "closes":"23:59"
+    }
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"24小时不打烊自助服务",
+  "url":"https://www.quanrizizhu.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.quanrizizhu.example/?#network",
+    "query-input":"required name=query"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"夜间设备出故障，真的有人处理吗？","acceptedAnswer":{"@type":"Answer","text":"夜间值守坐席与运维网格同步在线，系统先远程诊断复位，无法恢复时立即就近派单，工程师平均十五分钟内到场。"}},
+    {"@type":"Question","name":"无人值守门店如何保障安全？","acceptedAnswer":{"@type":"Answer","text":"出入需刷脸或扫码核验，门禁记录留存，配备监控与环境传感，异常情况触发告警并联动处置。"}},
+    {"@type":"Question","name":"自助寄存按什么标准计费？","acceptedAnswer":{"@type":"Answer","text":"按小时计费并设当日封顶，下单前展示时长、单价与封顶金额，完成后生成可核对的电子凭证。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* active nav highlight */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1) navLinks[idx].classList.add('active');
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* filter + search */
+  var storeGrid = document.getElementById('storeGrid');
+  var cards = Array.prototype.slice.call(storeGrid.querySelectorAll('.store-card'));
+  var searchInput = document.getElementById('storeSearch');
+  var searchClear = document.getElementById('searchClear');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var filterHint = document.getElementById('filterHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okTag = currentTag === '全部' || tag === currentTag;
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var show = okTag && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterHint.textContent = '当前展示 ' + visible + ' 个自助网点' +
+      (currentTag === '全部' ? '' : '（区域：' + currentTag + '）') +
+      (kw ? '（关键词：' + kw + '）' : '');
+    emptyNote.classList.toggle('show', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchClear.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* like & save */
+  var savedSet = {};
+  storeGrid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numSpan = likeBtn.querySelector('.num');
+      var n = parseInt(likeBtn.getAttribute('data-n'), 10) || 0;
+      if(likeBtn.classList.contains('liked')){
+        n = Math.max(0, n - 1);
+        likeBtn.classList.remove('liked');
+        likeBtn.firstChild.nodeValue = '♡ 点赞 ';
+      }else{
+        n = n + 1;
+        likeBtn.classList.add('liked');
+        likeBtn.firstChild.nodeValue = '♥ 已赞 ';
+        toast('已为该网点点赞');
+      }
+      likeBtn.setAttribute('data-n', String(n));
+      numSpan.textContent = String(n);
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var title = saveBtn.closest('.store-card').querySelector('h3').textContent.trim();
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        delete savedSet[title];
+        toast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        savedSet[title] = true;
+        toast('已收藏「' + title + '」');
+      }
+    }
+  });
+
+  /* copy link */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可分享给同事');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* FAQ accordion */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* callback form */
+  var form = document.getElementById('callbackForm');
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var phone = document.getElementById('phoneInput').value.trim();
+    var need = document.getElementById('needInput').value.trim();
+    if(!/^1\d{10}$/.test(phone)){
+      modalTitle.textContent = '手机号格式有误';
+      modalText.textContent = '请填写 11 位手机号，例如 13800001111，方便夜间坐席回拨。';
+      modalMask.classList.add('show');
+      return;
+    }
+    modalTitle.textContent = '回拨请求已记录';
+    modalText.textContent = '已收到尾号 ' + phone.slice(-4) + ' 的请求' + (need ? '（需求：' + need + '）' : '') + '，夜间坐席会在方便时间联系你。';
+    modalMask.classList.add('show');
+    form.reset();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) modalMask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modalMask.classList.remove('show'); });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
